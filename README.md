@@ -52,7 +52,11 @@ Others       █░░░░░░░░░░░░░░░░░░░░░�
 ### 📈 GitHub activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=JordaoViktor&theme=github-compact&hide_border=true&area=true" alt="Contribution graph" />
+  <img src="https://streak-stats.demolab.com?user=JordaoViktor&theme=github-dark-blue&hide_border=true" alt="Contribution streak" />
+</p>
+
+<p align="center">
+  <img src="https://ghchart.rshah.org/2f81f7/JordaoViktor" alt="Contribution chart" width="100%" />
 </p>
 
 ---

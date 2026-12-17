@@ -22,15 +22,15 @@
 <sub>Measured by code size across my own repositories on GitHub.</sub>
 
 ```text
-TypeScript   █████████████████░░░░░░░░░░░░░   55.2 %
-PL/pgSQL     ████░░░░░░░░░░░░░░░░░░░░░░░░░░   12.6 %
-JavaScript   ██░░░░░░░░░░░░░░░░░░░░░░░░░░░░    8.1 %
-Elixir       ██░░░░░░░░░░░░░░░░░░░░░░░░░░░░    7.4 %
-Python       █░░░░░░░░░░░░░░░░░░░░░░░░░░░░░    4.5 %
-HTML         █░░░░░░░░░░░░░░░░░░░░░░░░░░░░░    3.3 %
-CSS          █░░░░░░░░░░░░░░░░░░░░░░░░░░░░░    3.3 %
-Go           █░░░░░░░░░░░░░░░░░░░░░░░░░░░░░    1.9 %
-Others       █░░░░░░░░░░░░░░░░░░░░░░░░░░░░░    3.7 %
+TypeScript   ███████████████░░░░░░░░░░░░░░░   50.2 %
+Python       ████░░░░░░░░░░░░░░░░░░░░░░░░░░   12.8 %
+PL/pgSQL     ███░░░░░░░░░░░░░░░░░░░░░░░░░░░   10.4 %
+JavaScript   ██░░░░░░░░░░░░░░░░░░░░░░░░░░░░    6.8 %
+Elixir       ██░░░░░░░░░░░░░░░░░░░░░░░░░░░░    6.1 %
+Go           █░░░░░░░░░░░░░░░░░░░░░░░░░░░░░    4.9 %
+CSS          █░░░░░░░░░░░░░░░░░░░░░░░░░░░░░    2.7 %
+HTML         █░░░░░░░░░░░░░░░░░░░░░░░░░░░░░    2.7 %
+Others       █░░░░░░░░░░░░░░░░░░░░░░░░░░░░░    3.4 %
 ```
 
 ### 🚀 Recent work
@@ -39,7 +39,8 @@ Others       █░░░░░░░░░░░░░░░░░░░░░�
 - 🧠 Built **[documind-ai](https://github.com/JordaoViktor/documind-ai)**: local-first document intelligence with FastAPI, RAG, LangGraph and Next.js
 - 🎨 Built **[ChromaLens](https://github.com/JordaoViktor/ChromaLens)**: real-time color picker for your camera with OpenCV, FastAPI and Next.js, giving live HEX, RGB and HSL values
 - ⚡ Built **[GoBench](https://github.com/JordaoViktor/Gobench)**: local-first API load tester in Go and Next.js, with live SSE metrics, HTTP tracing, baseline comparison and Prometheus/Grafana
-- 📡 Starting **[Pulseapi](https://github.com/JordaoViktor/Pulseapi)**: real-time API monitoring with Go, Next.js, PostgreSQL, Redis and OpenTelemetry
+- 📡 Built **[PulseAPI](https://github.com/JordaoViktor/Pulseapi)**: self-hosted API uptime and latency monitoring in Go and Next.js, with PostgreSQL scheduling, Redis Streams, incident alerts (email, Slack, Discord), a public status page and OpenTelemetry
+- 🔍 Built **[ReviewLens](https://github.com/JordaoViktor/Reviewlens)**: local-first code review platform that combines static analysis with local LLM agents, validates every finding against the reviewed snapshot and only publishes to GitHub after human approval
 - ⚗️ Exploring **Elixir** for automation and agent tooling
 
 ### 🤖 AI tooling
@@ -49,6 +50,7 @@ I like building the tools that let AI agents do real work, with limits enforced 
 - 🔌 **MCP servers** that connect LLMs to real tools: video editing, voice, rendering and generative video
 - 🛤️ **Agent pipelines** that take an issue to a pull request with quality gates, test retries and an independent reviewer model
 - 🧩 **RAG and agent workflows** with LangGraph, LangChain-style retrieval and local-first models
+- 🔍 **AI code review** that keeps LLMs grounded: every finding is checked against the evidence, and nothing reaches GitHub without a human
 - ⌨️ Day-to-day development with **Claude Code**, custom skills, hooks and parallel agents in isolated worktrees
 
 ### ☁️ Terraform & AWS
@@ -65,8 +67,8 @@ I like building the tools that let AI agents do real work, with limits enforced 
 
 | Project | What it is | Stack |
 | --- | --- | --- |
-| [ReviewLens](https://github.com/JordaoViktor/Reviewlens) 🚧 | Local-first AI-powered code review platform with static analysis | Python · FastAPI · LangGraph · MCP · GitHub Apps · Next.js |
-| [Pulseapi](https://github.com/JordaoViktor/Pulseapi) 🚧 | Real-time API monitoring and observability platform | Go · Next.js · PostgreSQL · Redis · OpenTelemetry |
+| [ReviewLens](https://github.com/JordaoViktor/Reviewlens) | Local-first AI code review with static analysis and human-approved GitHub feedback | Python · FastAPI · LangGraph · Ollama · Semgrep · MCP · Next.js |
+| [PulseAPI](https://github.com/JordaoViktor/Pulseapi) | Self-hosted API uptime and latency monitoring with incidents and alerts | Go · Next.js · PostgreSQL · Redis Streams · OpenTelemetry · Grafana |
 | [GoBench](https://github.com/JordaoViktor/Gobench) | API performance and load testing tool with live metrics and network tracing | Go · Next.js · SQLite · Prometheus · Grafana · Terraform |
 | [documind-ai](https://github.com/JordaoViktor/documind-ai) | Local-first AI document intelligence platform | Python · FastAPI · LangGraph · Next.js · Terraform · AWS |
 | [ChromaLens](https://github.com/JordaoViktor/ChromaLens) | Real-time color detection from your camera (HEX, RGB, HSL) | Python · OpenCV · FastAPI · Next.js |

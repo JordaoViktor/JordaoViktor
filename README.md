@@ -33,12 +33,12 @@ Go           █░░░░░░░░░░░░░░░░░░░░░�
 Others       █░░░░░░░░░░░░░░░░░░░░░░░░░░░░░    3.7 %
 ```
 
-### 🚀 What I'm up to
+### 🚀 Recent work
 
 - 📱 Shipping cross-platform apps with **Expo / React Native** (iOS, Android and web) on top of **Supabase**, from the UI down to the database, RLS and edge functions
-- 🧠 Building **[documind-ai](https://github.com/JordaoViktor/documind-ai)**: local-first document intelligence with FastAPI, RAG, LangGraph and Next.js
-- 🎨 Building **[ChromaLens](https://github.com/JordaoViktor/ChromaLens)**: real-time color picker for your camera with OpenCV, FastAPI and Next.js, giving live HEX, RGB and HSL values
-- ⚡ Building **[GoBench](https://github.com/JordaoViktor/Gobench)**: local-first API load tester in Go and Next.js, with live SSE metrics, HTTP tracing, baseline comparison and Prometheus/Grafana
+- 🧠 Built **[documind-ai](https://github.com/JordaoViktor/documind-ai)**: local-first document intelligence with FastAPI, RAG, LangGraph and Next.js
+- 🎨 Built **[ChromaLens](https://github.com/JordaoViktor/ChromaLens)**: real-time color picker for your camera with OpenCV, FastAPI and Next.js, giving live HEX, RGB and HSL values
+- ⚡ Built **[GoBench](https://github.com/JordaoViktor/Gobench)**: local-first API load tester in Go and Next.js, with live SSE metrics, HTTP tracing, baseline comparison and Prometheus/Grafana
 - 📡 Starting **[Pulseapi](https://github.com/JordaoViktor/Pulseapi)**: real-time API monitoring with Go, Next.js, PostgreSQL, Redis and OpenTelemetry
 - ⚗️ Exploring **Elixir** for automation and agent tooling
 

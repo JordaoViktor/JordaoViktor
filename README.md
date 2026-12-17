@@ -65,6 +65,7 @@ I like building the tools that let AI agents do real work, with limits enforced 
 
 | Project | What it is | Stack |
 | --- | --- | --- |
+| [ReviewLens](https://github.com/JordaoViktor/Reviewlens) 🚧 | Local-first AI-powered code review platform with static analysis | Python · FastAPI · LangGraph · MCP · GitHub Apps · Next.js |
 | [Pulseapi](https://github.com/JordaoViktor/Pulseapi) 🚧 | Real-time API monitoring and observability platform | Go · Next.js · PostgreSQL · Redis · OpenTelemetry |
 | [GoBench](https://github.com/JordaoViktor/Gobench) | API performance and load testing tool with live metrics and network tracing | Go · Next.js · SQLite · Prometheus · Grafana · Terraform |
 | [documind-ai](https://github.com/JordaoViktor/documind-ai) | Local-first AI document intelligence platform | Python · FastAPI · LangGraph · Next.js · Terraform · AWS |

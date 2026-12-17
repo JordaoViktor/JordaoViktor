@@ -1,13 +1,12 @@
-<h1 align="center">Hey, I'm Jordão 👋</h1>
+<h1 align="center">Hey, I'm Jordão Victor 👋</h1>
 
 <p align="center">
-  <b>Brazilian mobile & front-end developer</b> building apps with React Native, TypeScript and a growing taste for AI tooling.
+  <b>Brazilian mobile & fullstack developer</b> building apps end to end with React Native, TypeScript and Supabase, and the AI tooling that helps ship them.
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/📍%20Florianópolis,%20SC-Brasil-009c3b?style=flat-square" alt="Florianópolis, Brasil" />
   <img src="https://img.shields.io/badge/work-@mylucy-6e40c9?style=flat-square" alt="Working at mylucy" />
-  <img src="https://komarev.com/ghpvc/?username=JordaoViktor&style=flat-square&color=blue&label=profile+views" alt="Profile views" />
 </p>
 
 ---
@@ -35,9 +34,18 @@ Others       █░░░░░░░░░░░░░░░░░░░░░�
 
 ### 🚀 What I'm up to
 
-- 📱 Shipping cross-platform apps with **Expo / React Native** (iOS, Android and web) on top of **Supabase**
-- 🤖 Building **[documind-ai](https://github.com/JordaoViktor/documind-ai)**: local-first document intelligence with FastAPI, RAG, LangGraph and Next.js
+- 📱 Shipping cross-platform apps with **Expo / React Native** (iOS, Android and web) on top of **Supabase**, from the UI down to the database, RLS and edge functions
+- 🧠 Building **[documind-ai](https://github.com/JordaoViktor/documind-ai)**: local-first document intelligence with FastAPI, RAG, LangGraph and Next.js
 - ⚗️ Exploring **Elixir** for automation and agent tooling
+
+### 🤖 AI tooling
+
+I like building the tools that let AI agents do real work, with limits enforced by code instead of prompts:
+
+- 🔌 **MCP servers** that connect LLMs to real tools: video editing, voice, rendering and generative video
+- 🛤️ **Agent pipelines** that take an issue to a pull request with quality gates, test retries and an independent reviewer model
+- 🧩 **RAG and agent workflows** with LangGraph, LangChain-style retrieval and local-first models
+- ⌨️ Day-to-day development with **Claude Code**, custom skills, hooks and parallel agents in isolated worktrees
 
 ### ☁️ Terraform & AWS (study-only)
 

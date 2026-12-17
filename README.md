@@ -68,16 +68,6 @@ I like building the tools that let AI agents do real work, with limits enforced 
 | [RickAndMorty](https://github.com/JordaoViktor/RickAndMorty) | Native iOS app for the Rick and Morty API | Swift |
 | [olx-clone](https://github.com/JordaoViktor/olx-clone) | Marketplace UI study | React · Redux · Styled Components |
 
-### 📈 GitHub activity
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=JordaoViktor&theme=github-dark-blue&hide_border=true" alt="Contribution streak" />
-</p>
-
-<p align="center">
-  <img src="https://ghchart.rshah.org/2f81f7/JordaoViktor" alt="Contribution chart" width="100%" />
-</p>
-
 ---
 
 <p align="center">

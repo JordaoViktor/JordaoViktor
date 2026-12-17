@@ -14,7 +14,7 @@
 ### 🛠️ Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,react,nodejs,nextjs,supabase,postgres,elixir,python,fastapi,opencv,kotlin,swift,html,css,styledcomponents,redux,git,vscode,aws,terraform,docker,githubactions,redis&perline=9" alt="Tech stack" />
+  <img src="https://skillicons.dev/icons?i=ts,js,go,react,nodejs,nextjs,supabase,postgres,elixir,python,fastapi,opencv,kotlin,swift,html,css,styledcomponents,redux,git,vscode,aws,terraform,docker,githubactions,redis,prometheus,grafana&perline=9" alt="Tech stack" />
 </p>
 
 ### 📊 Languages I use the most
@@ -22,14 +22,15 @@
 <sub>Measured by code size across my own repositories on GitHub.</sub>
 
 ```text
-TypeScript   █████████████████░░░░░░░░░░░░░   55.3 %
-PL/pgSQL     ████░░░░░░░░░░░░░░░░░░░░░░░░░░   13.3 %
-JavaScript   ███░░░░░░░░░░░░░░░░░░░░░░░░░░░    8.5 %
-Elixir       ██░░░░░░░░░░░░░░░░░░░░░░░░░░░░    7.8 %
-Python       █░░░░░░░░░░░░░░░░░░░░░░░░░░░░░    4.4 %
-HTML         █░░░░░░░░░░░░░░░░░░░░░░░░░░░░░    3.5 %
-CSS          █░░░░░░░░░░░░░░░░░░░░░░░░░░░░░    3.4 %
-Others       █░░░░░░░░░░░░░░░░░░░░░░░░░░░░░    3.8 %
+TypeScript   █████████████████░░░░░░░░░░░░░   55.2 %
+PL/pgSQL     ████░░░░░░░░░░░░░░░░░░░░░░░░░░   12.6 %
+JavaScript   ██░░░░░░░░░░░░░░░░░░░░░░░░░░░░    8.1 %
+Elixir       ██░░░░░░░░░░░░░░░░░░░░░░░░░░░░    7.4 %
+Python       █░░░░░░░░░░░░░░░░░░░░░░░░░░░░░    4.5 %
+HTML         █░░░░░░░░░░░░░░░░░░░░░░░░░░░░░    3.3 %
+CSS          █░░░░░░░░░░░░░░░░░░░░░░░░░░░░░    3.3 %
+Go           █░░░░░░░░░░░░░░░░░░░░░░░░░░░░░    1.9 %
+Others       █░░░░░░░░░░░░░░░░░░░░░░░░░░░░░    3.7 %
 ```
 
 ### 🚀 What I'm up to
@@ -37,6 +38,8 @@ Others       █░░░░░░░░░░░░░░░░░░░░░�
 - 📱 Shipping cross-platform apps with **Expo / React Native** (iOS, Android and web) on top of **Supabase**, from the UI down to the database, RLS and edge functions
 - 🧠 Building **[documind-ai](https://github.com/JordaoViktor/documind-ai)**: local-first document intelligence with FastAPI, RAG, LangGraph and Next.js
 - 🎨 Building **[ChromaLens](https://github.com/JordaoViktor/ChromaLens)**: real-time color picker for your camera with OpenCV, FastAPI and Next.js, giving live HEX, RGB and HSL values
+- ⚡ Building **[GoBench](https://github.com/JordaoViktor/Gobench)**: local-first API load tester in Go and Next.js, with live SSE metrics, HTTP tracing, baseline comparison and Prometheus/Grafana
+- 📡 Starting **[Pulseapi](https://github.com/JordaoViktor/Pulseapi)**: real-time API monitoring with Go, Next.js, PostgreSQL, Redis and OpenTelemetry
 - ⚗️ Exploring **Elixir** for automation and agent tooling
 
 ### 🤖 AI tooling
@@ -56,12 +59,14 @@ I like building the tools that let AI agents do real work, with limits enforced 
 </p>
 
 - 🏗️ **Infrastructure as Code with Terraform**: VPC/NAT, ALB, ECR, ECS Fargate, ElastiCache Redis with TLS, Secrets Manager, CloudWatch Logs and least-privilege IAM.
-- 🧪 The **documind-ai** repo includes an AWS infrastructure scaffold in Terraform, checked in CI with `terraform fmt` / `init` / `validate`.
+- 🧪 **documind-ai** and **GoBench** include AWS infrastructure scaffolds in Terraform, checked in CI with `terraform fmt` / `init` / `validate`.
 
 ### 📌 Some projects
 
 | Project | What it is | Stack |
 | --- | --- | --- |
+| [Pulseapi](https://github.com/JordaoViktor/Pulseapi) 🚧 | Real-time API monitoring and observability platform | Go · Next.js · PostgreSQL · Redis · OpenTelemetry |
+| [GoBench](https://github.com/JordaoViktor/Gobench) | API performance and load testing tool with live metrics and network tracing | Go · Next.js · SQLite · Prometheus · Grafana · Terraform |
 | [documind-ai](https://github.com/JordaoViktor/documind-ai) | Local-first AI document intelligence platform | Python · FastAPI · LangGraph · Next.js · Terraform · AWS |
 | [ChromaLens](https://github.com/JordaoViktor/ChromaLens) | Real-time color detection from your camera (HEX, RGB, HSL) | Python · OpenCV · FastAPI · Next.js |
 | [react-native-shimmer-effect](https://github.com/JordaoViktor/react-native-shimmer-effect) | ⚡ Shimmer / skeleton component written with Reanimated v2 | React Native · Reanimated |

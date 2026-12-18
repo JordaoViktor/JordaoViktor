@@ -1,84 +1,98 @@
-<h1 align="center">Hey, I'm Jordão Victor 👋</h1>
+<h1 align="center">Hi, I'm Jordão Victor 👋</h1>
 
 <p align="center">
-  <b>Brazilian mobile & fullstack developer</b> building apps end to end with React Native, TypeScript and Supabase, and the AI tooling that helps ship them.
+  <strong>Senior Software Engineer | Applied AI &amp; Agentic Engineering</strong>
+</p>
+
+<p align="center">Building AI-powered products, intelligent agents and scalable software systems.</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Location-Brazil-009c3b?style=flat-square" alt="Brazil" />
+  <img src="https://img.shields.io/badge/Work-Remote-2563eb?style=flat-square" alt="Remote" />
+  <img src="https://img.shields.io/badge/Software%20Engineering-6%20years-475569?style=flat-square" alt="6 years of software engineering" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/📍%20Florianópolis,%20SC-Brasil-009c3b?style=flat-square" alt="Florianópolis, Brasil" />
-  <img src="https://img.shields.io/badge/work-@mylucy-6e40c9?style=flat-square" alt="Working at mylucy" />
+  <a href="https://www.linkedin.com/in/jordao-victor/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:jordaovpinheiro@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&amp;logo=gmail&amp;logoColor=white" alt="Email" /></a>
 </p>
 
 ---
 
-### 🛠️ Stack
+## About me
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,go,react,nodejs,nextjs,supabase,postgres,elixir,python,fastapi,opencv,kotlin,swift,html,css,styledcomponents,redux,git,vscode,aws,terraform,docker,githubactions,redis,prometheus,grafana&perline=9" alt="Tech stack" />
+I'm a Senior Software Engineer with 6 years of experience building mobile, web and enterprise applications, complemented by hands-on work in applied AI, LLM-powered products, agent orchestration and backend engineering.
+
+I build AI systems with a focus on reliability, evaluation, security, observability and human-in-the-loop workflows. My background in React Native, React and TypeScript helps me turn AI capabilities into usable, end-to-end products.
+
+## AI & Agentic Engineering
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,fastapi,pytorch,opencv&amp;perline=8" alt="Python, FastAPI, PyTorch and OpenCV" />
 </p>
 
-### 📊 Languages I use the most
+**LLM applications:** Retrieval-Augmented Generation (RAG), embeddings, hybrid retrieval, pgvector, LangGraph, Ollama, citation validation and LLM evaluation.
 
-<sub>Measured by code size across my own repositories on GitHub.</sub>
+**Agentic systems:** Model Context Protocol (MCP), multi-agent orchestration, tool integration, evidence-grounded code review, quality gates and human approval.
 
-```text
-TypeScript   ███████████████░░░░░░░░░░░░░░░   50.2 %
-Python       ████░░░░░░░░░░░░░░░░░░░░░░░░░░   12.8 %
-PL/pgSQL     ███░░░░░░░░░░░░░░░░░░░░░░░░░░░   10.4 %
-JavaScript   ██░░░░░░░░░░░░░░░░░░░░░░░░░░░░    6.8 %
-Elixir       ██░░░░░░░░░░░░░░░░░░░░░░░░░░░░    6.1 %
-Go           █░░░░░░░░░░░░░░░░░░░░░░░░░░░░░    4.9 %
-CSS          █░░░░░░░░░░░░░░░░░░░░░░░░░░░░░    2.7 %
-HTML         █░░░░░░░░░░░░░░░░░░░░░░░░░░░░░    2.7 %
-Others       █░░░░░░░░░░░░░░░░░░░░░░░░░░░░░    3.4 %
-```
+**Computer vision:** OpenCV, YOLO, PyTorch, ONNX Runtime, MediaPipe, object detection, tracking and real-time inference.
 
-### 🚀 Recent work
+**AI-assisted development:** Claude Code, custom skills, hooks and parallel agents in isolated worktrees.
 
-- 📱 Shipping cross-platform apps with **Expo / React Native** (iOS, Android and web) on top of **Supabase**, from the UI down to the database, RLS and edge functions
-- 🧠 Built **[documind-ai](https://github.com/JordaoViktor/documind-ai)**: local-first document intelligence with FastAPI, RAG, LangGraph and Next.js
-- 🎨 Built **[ChromaLens](https://github.com/JordaoViktor/ChromaLens)**: real-time color picker for your camera with OpenCV, FastAPI and Next.js, giving live HEX, RGB and HSL values
-- ⚡ Built **[GoBench](https://github.com/JordaoViktor/Gobench)**: local-first API load tester in Go and Next.js, with live SSE metrics, HTTP tracing, baseline comparison and Prometheus/Grafana
-- 📡 Built **[PulseAPI](https://github.com/JordaoViktor/Pulseapi)**: self-hosted API uptime and latency monitoring in Go and Next.js, with PostgreSQL scheduling, Redis Streams, incident alerts (email, Slack, Discord), a public status page and OpenTelemetry
-- 🔍 Built **[ReviewLens](https://github.com/JordaoViktor/Reviewlens)**: local-first code review platform that combines static analysis with local LLM agents, validates every finding against the reviewed snapshot and only publishes to GitHub after human approval
-- ⚗️ Exploring **Elixir** for automation and agent tooling
+## Featured Engineering Projects
 
-### 🤖 AI tooling
-
-I like building the tools that let AI agents do real work, with limits enforced by code instead of prompts:
-
-- 🔌 **MCP servers** that connect LLMs to real tools: video editing, voice, rendering and generative video
-- 🛤️ **Agent pipelines** that take an issue to a pull request with quality gates, test retries and an independent reviewer model
-- 🧩 **RAG and agent workflows** with LangGraph, LangChain-style retrieval and local-first models
-- 🔍 **AI code review** that keeps LLMs grounded: every finding is checked against the evidence, and nothing reaches GitHub without a human
-- ⌨️ Day-to-day development with **Claude Code**, custom skills, hooks and parallel agents in isolated worktrees
-
-### ☁️ Terraform & AWS
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Terraform-844FBA?style=flat-square&logo=terraform&logoColor=white" alt="Terraform" />
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white" alt="AWS" />
-</p>
-
-- 🏗️ **Infrastructure as Code with Terraform**: VPC/NAT, ALB, ECR, ECS Fargate, ElastiCache Redis with TLS, Secrets Manager, CloudWatch Logs and least-privilege IAM.
-- 🧪 **documind-ai** and **GoBench** include AWS infrastructure scaffolds in Terraform, checked in CI with `terraform fmt` / `init` / `validate`.
-
-### 📌 Some projects
-
-| Project | What it is | Stack |
+| Project | Engineering focus | Core technologies |
 | --- | --- | --- |
-| [ReviewLens](https://github.com/JordaoViktor/Reviewlens) | Local-first AI code review with static analysis and human-approved GitHub feedback | Python · FastAPI · LangGraph · Ollama · Semgrep · MCP · Next.js |
-| [PulseAPI](https://github.com/JordaoViktor/Pulseapi) | Self-hosted API uptime and latency monitoring with incidents and alerts | Go · Next.js · PostgreSQL · Redis Streams · OpenTelemetry · Grafana |
-| [GoBench](https://github.com/JordaoViktor/Gobench) | API performance and load testing tool with live metrics and network tracing | Go · Next.js · SQLite · Prometheus · Grafana · Terraform |
-| [documind-ai](https://github.com/JordaoViktor/documind-ai) | Local-first AI document intelligence platform | Python · FastAPI · LangGraph · Next.js · Terraform · AWS |
-| [ChromaLens](https://github.com/JordaoViktor/ChromaLens) | Real-time color detection from your camera (HEX, RGB, HSL) | Python · OpenCV · FastAPI · Next.js |
-| [react-native-shimmer-effect](https://github.com/JordaoViktor/react-native-shimmer-effect) | ⚡ Shimmer / skeleton component written with Reanimated v2 | React Native · Reanimated |
-| [pokedex](https://github.com/JordaoViktor/pokedex) | Native Android Pokédex | Kotlin |
-| [RickAndMorty](https://github.com/JordaoViktor/RickAndMorty) | Native iOS app for the Rick and Morty API | Swift |
-| [olx-clone](https://github.com/JordaoViktor/olx-clone) | Marketplace UI study | React · Redux · Styled Components |
+| [**ReviewLens**](https://github.com/JordaoViktor/Reviewlens) | Evidence-grounded AI code review, static analysis, agent workflows and human-approved feedback | Python · FastAPI · LangGraph · Ollama · Semgrep · MCP |
+| [**DocuMind AI**](https://github.com/JordaoViktor/documind-ai) | Document intelligence, hybrid retrieval, RAG evaluation and validated citations | Python · FastAPI · LangGraph · pgvector · Ollama |
+| [**ObjectLens**](https://github.com/JordaoViktor/Objectlens) | Real-time object detection, tracking, local inference and model benchmarking | YOLO · PyTorch · ONNX Runtime · OpenCV · FastAPI |
+| [**CapCut MCP**](https://github.com/JordaoViktor/capcut-mcp-full) | MCP server fork extended with macOS support and fixes to CapCut project writing | Elixir · OTP · MCP |
+| [**PulseAPI**](https://github.com/JordaoViktor/Pulseapi) | Continuous API monitoring, incident detection, asynchronous jobs and observability | Go · PostgreSQL · Redis Streams · OpenTelemetry · Grafana |
+| [**GoBench**](https://github.com/JordaoViktor/Gobench) | Bounded API load testing, HTTP tracing, concurrent workers and live metrics | Go · SSE · SQLite · Prometheus · Grafana |
+
+### Engineering evidence
+
+- **ReviewLens:** 120 backend tests reported passing; real MCP stdio integration test. Live GitHub publishing remains unverified.
+- **DocuMind AI:** 73 backend tests and 81% coverage reported; RAG evaluation on a small synthetic English/Portuguese dataset.
+- **ObjectLens:** documented local inference with PyTorch MPS, ONNX parity checks and reproducible benchmark reports.
+
+See each project's README and verification documentation for measured results, test conditions and known limitations.
+
+### Additional projects
+
+- [ChromaLens](https://github.com/JordaoViktor/ChromaLens) — real-time camera color analysis with Python, OpenCV and FastAPI.
+- [MotionCoach AI](https://github.com/JordaoViktor/Motioncoach-ai) — exploratory camera-based exercise tracking and pose estimation project.
+- [React Native Shimmer Effect](https://github.com/JordaoViktor/react-native-shimmer-effect) — Reanimated-based mobile UI component.
+- [Pokédex](https://github.com/JordaoViktor/pokedex) — native Android project in Kotlin.
+- [Rick and Morty](https://github.com/JordaoViktor/RickAndMorty) — native iOS project in Swift.
+- [OLX Clone](https://github.com/JordaoViktor/olx-clone) — React marketplace UI study.
+
+## Backend & Infrastructure
+
+<p>
+  <img src="https://skillicons.dev/icons?i=go,nodejs,postgres,redis,supabase,docker,terraform,aws,prometheus,grafana,githubactions,elixir&amp;perline=6" alt="Backend and infrastructure technology stack" />
+</p>
+
+Go · Node.js · REST APIs · PostgreSQL · Redis · Celery · Docker · OpenTelemetry · Prometheus · Grafana · GitHub Actions.
+
+**Cloud & Infrastructure as Code:** exploring AWS architecture with Terraform. DocuMind AI and GoBench include study-only infrastructure scaffolds and validation workflows; no live AWS deployment is claimed.
+
+## Frontend & Mobile
+
+<p>
+  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,redux,kotlin,swift&amp;perline=7" alt="Frontend and mobile technology stack" />
+</p>
+
+TypeScript · React · Next.js · React Native · Expo · Swift · Kotlin · Zustand · TanStack Query · Reanimated.
+
+## Engineering practices
+
+Automated testing with Pytest, Vitest, Playwright and Go testing · CI/CD · API security · reproducible benchmarks · architecture documentation · local-first development.
 
 ---
 
-<p align="center">
-  <i>Feel free to look around, open an issue or reach out. Bora codar! 🇧🇷</i>
-</p>
+## Let's connect
+
+I'm interested in Applied AI, AI Developer Tools, Agentic Engineering and Full-Stack AI product development, alongside senior software engineering opportunities.
+
+[LinkedIn](https://www.linkedin.com/in/jordao-victor/) · [Email](mailto:jordaovpinheiro@gmail.com)
